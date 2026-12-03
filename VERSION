@@ -1,0 +1,9 @@
+V1.0
+2026-12-03
+
+Cold Chain Quality Digital Twin for Citrus & Strawberry
+- Multi-region thermal model (surface / core)
+- Packaging ventilation → h / τ mapping
+- Respiration heat, quality kinetics, mass loss, RSL
+- Scenario-driven packaging recommendations
+- Interactive Web UI + Python prototype
